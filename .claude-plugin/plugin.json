@@ -1,0 +1,20 @@
+{
+  "name": "fresh-code",
+  "displayName": "Fresh Code",
+  "version": "0.1.0",
+  "description": "Makes Claude check the latest stable versions and current APIs of libraries, frameworks and tools before it writes code.",
+  "author": {
+    "name": "Arda Furkan Deveci",
+    "url": "https://github.com/SIEM-06"
+  },
+  "homepage": "https://github.com/SIEM-06/fresh-code-skill",
+  "repository": "https://github.com/SIEM-06/fresh-code-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "dependencies",
+    "versions",
+    "coding",
+    "developer-tools"
+  ]
+}

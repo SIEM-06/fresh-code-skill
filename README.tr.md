@@ -50,7 +50,15 @@ Seçenekler: makine tarafından okunabilir çıktı için `--json`, ön sürüml
 
 ## Kurulum
 
-**Claude Code**
+**Claude Code eklentisi (tek komut)**
+
+```text
+/plugin install fresh-code --marketplace SIEM-06/fresh-code-skill
+```
+
+Ya da marketplace'i bir kez ekleyip oradan kurun: `/plugin marketplace add SIEM-06/fresh-code-skill`, ardından `/plugin install fresh-code@fresh-code-skill`. Tüm skill'lerim tek bir marketplace'te de var: `/plugin marketplace add SIEM-06/claude-profession-skills`.
+
+**Claude Code (elle kopyalama)**
 
 ```bash
 git clone https://github.com/SIEM-06/fresh-code-skill.git

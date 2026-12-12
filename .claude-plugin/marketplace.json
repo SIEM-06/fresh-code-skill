@@ -1,0 +1,15 @@
+{
+  "name": "fresh-code-skill",
+  "description": "Fresh Code by Arda Furkan Deveci (SIEM-06)",
+  "owner": {
+    "name": "Arda Furkan Deveci",
+    "url": "https://github.com/SIEM-06"
+  },
+  "plugins": [
+    {
+      "name": "fresh-code",
+      "source": "./",
+      "description": "Makes Claude check the latest stable versions and current APIs of libraries, frameworks and tools before it writes code."
+    }
+  ]
+}
